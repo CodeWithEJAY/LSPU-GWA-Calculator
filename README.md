@@ -12,10 +12,6 @@
   <img src="https://img.shields.io/badge/GitHub_Pages-Live-222222?logo=github&logoColor=white" alt="GitHub Pages">
 </p>
  
-<p align="center">
-  <a href="https://codewithejay.github.io/LSPU-GWA-Calculator/"><strong>🌐 View Live Website</strong></a>
-</p>
- 
 ---
  
 ## 🎓 About
