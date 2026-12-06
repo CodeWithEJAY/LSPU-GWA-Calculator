@@ -1,7 +1,6 @@
 # LSPU GWA CALCULATOR
-### A Responsive GWA, Dean's Lister, and Latin Honors Calculator for LSPU Students
- 
 <p align="center">
+  ### A Responsive GWA, Dean's Lister, and Latin Honors Calculator for LSPU Students
   Compute your semestral and cumulative General Weighted Average using the Laguna State Polytechnic University grading system, and instantly check if you qualify for Dean's Lister or Latin Honors.
 </p>
  
