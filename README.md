@@ -1,6 +1,6 @@
 # LSPU GWA CALCULATOR
 ### A Responsive GWA, Dean's Lister, and Latin Honors Calculator for LSPU Students
-
+ 
 <p align="center">
   Compute your semestral and cumulative General Weighted Average using the Laguna State Polytechnic University grading system, and instantly check if you qualify for Dean's Lister or Latin Honors.
 </p>
@@ -9,6 +9,11 @@
   <img src="https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white" alt="HTML5">
   <img src="https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white" alt="CSS3">
   <img src="https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/GitHub_Pages-Live-222222?logo=github&logoColor=white" alt="GitHub Pages">
+</p>
+ 
+<p align="center">
+  <a href="https://codewithejay.github.io/LSPU-GWA-Calculator/"><strong>🌐 View Live Website</strong></a>
 </p>
  
 ---
@@ -90,7 +95,7 @@ CGWA = Σ(term GWA × term units) ÷ Σ(term units)
  
 **Latin Honors**
  
-| Honor | CGWA |
+| Honor | CWAG |
 |---|:---:|
 | Summa Cum Laude | 1.00 to 1.20 |
 | Magna Cum Laude | 1.21 to 1.45 |
@@ -109,7 +114,7 @@ CGWA = Σ(term GWA × term units) ÷ Σ(term units)
 | **JavaScript** | Calculator logic, dynamic rows, and scroll effects |
 | **IntersectionObserver API** | Fade-in effects while scrolling |
 | **SVG** | Social media and UI icons |
-| **Vercel** | Free website hosting |
+| **GitHub Pages** | Free website hosting |
  
 ---
  
@@ -172,6 +177,7 @@ Double-click `index.html` to open it in your browser.
  
 - Keep `index.html`, `style.css`, and `script.js` in the correct folder structure.
 - Do not move images without updating their references in the code.
+- Always push to the `main` branch, which is the branch used by GitHub Pages.
 - The calculator runs fully in the browser and does not store or send any grade data.
  
 ---
