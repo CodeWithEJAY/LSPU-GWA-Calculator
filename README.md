@@ -40,8 +40,8 @@ Built entirely with HTML, CSS, and JavaScript, it runs directly in the browser w
  
 - **Semestral GWA Calculator** – Add or remove subjects with course code, description, units, type, and grade.
 - **Dean's Lister Checker** – Instantly shows "Qualifies for Dean's Lister" or "Doesn't qualify for Dean's Lister."
-- **Cumulative GWA (CWAG)** – Track multiple terms and academic years to compute your cumulative average.
-- **Latin Honors Checker** – Shows Summa Cum Laude, Magna Cum Laude, or Cum Laude based on your CWAG.
+- **Cumulative GWA (CGWA)** – Track multiple terms and academic years to compute your cumulative average.
+- **Latin Honors Checker** – Shows Summa Cum Laude, Magna Cum Laude, or Cum Laude based on your CGWA.
 - **Color-Coded Grades** – Each grade is labeled by description (e.g., 1.25 is Excellent in green).
 - **PATHFIT and NSTP Included** – Counted in the GWA computation, following the LSPU memo.
 - **Responsive Design** – Works on mobile, tablet, and desktop.
@@ -87,15 +87,15 @@ INC and DRP have no numeric value, so they are left out of the average but disqu
 - Any grade from 2.25 to 5.00, INC, or DRP disqualifies the student.
 - The GWA must be between 1.00 and 1.75.
  
-### Cumulative GWA (CWAG)
+### Cumulative GWA (CGWA)
  
 ```text
-CWAG = Σ(term GWA × term units) ÷ Σ(term units)
+CGWA = Σ(term GWA × term units) ÷ Σ(term units)
 ```
  
 **Latin Honors**
  
-| Honor | CWAG |
+| Honor | CGWA |
 |---|:---:|
 | Summa Cum Laude | 1.00 to 1.20 |
 | Magna Cum Laude | 1.21 to 1.45 |
