@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>LSPU GWA Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="images/logo.png">
+</head>
+
+<body>
+
+    <!-- ===================== NAVBAR ===================== -->
+    <nav>
+        <a class="brand" href="#top">
+            <img src="images/logo.png" alt="LSPU logo">LSPU
+        </a>
+        <button id="burger" aria-label="Menu">☰</button>
+        <div class="links" id="links">
+            <a href="#about">About</a>
+            <a href="#semestral">Semestral GWA</a>
+            <a href="#cumulative">Cumulative GWA</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <!-- ===================== HERO ===================== -->
+    <header class="hero fade" id="top">
+        <h1>Laguna State Polytechnic University (LSPU) GWA Calculator</h1>
+        <p>
+            Compute your semestral GWA and cumulative GWA, and check if you qualify for
+            Dean’s Lister or Latin Honors at Laguna State Polytechnic University.
+            <i>(Note that this is not an official LSPU Product, this is only a personal project).</i>
+        </p>
+    </header>
+
+    <!-- ===================== ABOUT ===================== -->
+    <section id="about">
+        <div class="wrap">
+            <h2 class="fade">About</h2>
+
+            <div class="card fade">
+                <h3>About this Calculator</h3>
+                <p>
+                    A free tool for Laguna State Polytechnic University (LSPU) students to estimate their General Weighted Average (GWA)
+                    per semester and their Cumulative General Weighted Average (CGWA) for Latin Honors. Results are
+                    estimates only. Always confirm with the Office of the University Registrar (OUR) and the official Student Handbook.
+                </p>
+            </div>
+
+            <div class="card fade">
+                <h3>Grading System and Coursework</h3>
+                <div class="tw">
+                    <table id="gt">
+                        <tr>
+                            <th>Grade</th>
+                            <th>Equivalent</th>
+                            <th>Description</th>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+
+            <div class="card fade">
+                <h3>Semestral GWA Computation</h3>
+                <p>
+                    GWA = Σ(grade × units) ÷ Σ(units). Per the LSPU memo, PATHFIT and NSTP courses
+                    are included in the computation. INC and DRP have no numeric value, so they are
+                    left out of the average (but disqualify you from Dean’s Lister).
+                </p>
+                <p>
+                    <b>Dean’s Lister:</b> every grade must be 1.00–2.00 (no 2.25 to 5.00, INC or DRP)
+                    and the GWA must be 1.00 to 1.75.
+                </p>
+            </div>
+
+            <div class="card fade">
+                <h3>Cumulative GWA (CGWA) Computation</h3>
+                <p>
+                    CGWA = Σ(term GWA × term units) ÷ Σ(term units) across all terms.
+                    Latin Honors:
+                    <b>Summa Cum Laude</b> 1.00–1.20,
+                    <b>Magna Cum Laude</b> 1.21–1.45,
+                    <b>Cum Laude</b> 1.46–1.75.
+                </p>
+            </div>
+
+            <div class="card fade">
+                <h3>References Used</h3>
+                <p>
+                    <a href="https://lspu.edu.ph/" target="_blank" rel="noopener">
+                        Laguna State Polytechnic University Official Website
+                    </a>
+                </p>
+                <p>
+                    <a href="https://drive.google.com/drive/folders/1IQ_2vcS9sScXnr-YztquQfT3YzGMejwq"
+                        target="_blank" rel="noopener">
+                        Laguna State Polytechnic University Student Handbook
+                    </a>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== SEMESTRAL GWA ===================== -->
+    <section id="semestral" class="bgimg">
+        <div class="calc fade">
+            <div class="card">
+                <h2>Semestral GWA</h2>
+
+                <div class="top">
+                    <div>
+                        <label>Term/Semester</label>
+                        <select id="term">
+                            <option>1st Semester</option>
+                            <option>2nd Semester</option>
+                            <option>Inter-semester</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label>Year</label>
+                        <select id="year">
+                            <option>1st Year</option>
+                            <option>2nd Year</option>
+                            <option>3rd Year</option>
+                            <option>4th Year</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div id="rows"></div>
+
+                <div class="acts">
+                    <button class="btn alt" id="add">＋ Add Subject</button>
+                    <button class="btn" id="calc">Calculate GWA</button>
+                </div>
+
+                <div class="res" id="res"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== CUMULATIVE GWA ===================== -->
+    <section id="cumulative" class="bgimg">
+        <div class="calc fade">
+            <div class="card">
+                <h2>Cumulative GWA (Latin Honors)</h2>
+
+                <div id="crows"></div>
+
+                <div class="acts">
+                    <button class="btn alt" id="cadd">＋ Add Term</button>
+                    <button class="btn" id="ccalc">Calculate GWA</button>
+                </div>
+
+                <div class="res" id="cres"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section id="contact">
+        <div class="wrap">
+            <h2 class="fade">Contact</h2>
+
+            <div class="card fade" style="text-align:center">
+                <h3>Developer Contact</h3>
+                <p>
+                    <b>Erickson Joseph Kristoffer P. Luna</b><br>
+                    LSPU Los Baños, Class of 2029
+                </p>
+
+                <div class="soc">
+                    <!-- Facebook -->
+                    <a href="https://www.facebook.com/erickson.lunaii" target="_blank" rel="noopener"
+                        aria-label="Facebook" title="Facebook">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                        </svg>
+                    </a>
+
+                    <!-- Instagram -->
+                    <a href="https://www.instagram.com/_e.jaykristoffer?fqnt=MWdzZms4M2c5OXMzdA==" target="_blank"
+                        rel="noopener" aria-label="Instagram" title="Instagram">
+                        <svg viewBox="0 0 24 24">
+                            <rect x="2" y="2" width="20" height="20" rx="5" />
+                            <circle cx="12" cy="12" r="4" />
+                            <path d="M17.5 6.5h.01" />
+                        </svg>
+                    </a>
+
+                    <!-- LinkedIn -->
+                    <a href="https://www.linkedin.com/in/ericksonjkpluna?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android"
+                        target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2zM4 2a2 2 0 1 1 0 4 2 2 0 0 1 0-4z" />
+                        </svg>
+                    </a>
+
+                    <!-- GitHub -->
+                    <a href="https://github.com/CodeWithEJAY" target="_blank" rel="noopener"
+                        aria-label="GitHub" title="GitHub">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                        </svg>
+                    </a>
+
+                    <!-- Email -->
+                    <a href="mailto:ejkristofferluna@gmail.com" aria-label="Email" title="Email">
+                        <svg viewBox="0 0 24 24">
+                            <rect x="2" y="4" width="20" height="16" rx="2" />
+                            <path d="m22 7-10 6L2 7" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer>
+        © 2026 LSPU GWA Calculator · Made by Erickson Joseph Kristoffer Luna 
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
