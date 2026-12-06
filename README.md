@@ -172,7 +172,6 @@ Double-click `index.html` to open it in your browser.
  
 - Keep `index.html`, `style.css`, and `script.js` in the correct folder structure.
 - Do not move images without updating their references in the code.
-- Always push to the `main` branch, which is the branch used by GitHub Pages.
 - The calculator runs fully in the browser and does not store or send any grade data.
  
 ---
