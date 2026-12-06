@@ -95,7 +95,7 @@ CGWA = Σ(term GWA × term units) ÷ Σ(term units)
  
 **Latin Honors**
  
-| Honor | CWAG |
+| Honor | CGWA |
 |---|:---:|
 | Summa Cum Laude | 1.00 to 1.20 |
 | Magna Cum Laude | 1.21 to 1.45 |
