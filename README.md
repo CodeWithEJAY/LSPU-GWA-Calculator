@@ -9,7 +9,6 @@
   <img src="https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white" alt="HTML5">
   <img src="https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white" alt="CSS3">
   <img src="https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?logo=javascript&logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/GitHub_Pages-Live-222222?logo=github&logoColor=white" alt="GitHub Pages">
 </p>
  
 ---
@@ -110,7 +109,7 @@ CGWA = Σ(term GWA × term units) ÷ Σ(term units)
 | **JavaScript** | Calculator logic, dynamic rows, and scroll effects |
 | **IntersectionObserver API** | Fade-in effects while scrolling |
 | **SVG** | Social media and UI icons |
-| **GitHub Pages** | Free website hosting |
+| **Vercel** | Free website hosting |
  
 ---
  
